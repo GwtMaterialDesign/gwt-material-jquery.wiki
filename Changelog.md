@@ -1,3 +1,10 @@
+### Version 2.0-rc6
+- Upgrade GWT Version to 2.8.1
+- Implement '_data' method. (Thanks @BenDol )
+- Fix issues with the Offset object. (Thanks @BenDol )
+- Add missing 'css' method. (Thanks @BenDol )
+- Upgrade Java version from 1.7 to 1.8
+
 ### Version 2.0-rc5 (Sync version from 1.0 to 2.0)
 - Proper handling of user.agent property on new GWT 2.8.0 configuration
 - Version change - from 1.0 - 2.0 (Sync all GMD Versions)
