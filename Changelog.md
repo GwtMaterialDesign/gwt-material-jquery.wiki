@@ -1,3 +1,9 @@
+### Version 2.0.1
+- FileReader added Events (onabort, onerror, onload, onloadstart, onloadend, onprogress;
+
+### Version 2.0
+- Official Release
+
 ### Version 2.0-rc7
 - Added FileJscore objects for File Handling feature.
 - Added MediaTrackConstraints JsInterop class to easily setup resolution.
