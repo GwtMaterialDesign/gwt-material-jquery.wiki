@@ -1,3 +1,8 @@
+### Version 2.1
+- Service Worker JSInteroped support
+- TBroyer Updates 
+- GWT 2.8.2
+
 ### Version 2.0.1
 - FileReader added Events (onabort, onerror, onload, onloadstart, onloadend, onprogress;
 
